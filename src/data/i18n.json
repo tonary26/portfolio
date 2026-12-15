@@ -207,15 +207,6 @@
         "long": "The active WooCommerce store was restored locally from a full backup. The homepage, navigation, product pages, checkout, and legal sections were updated in English, Spanish, German, and Italian. A compact installation plugin was prepared for safe production transfer without reuploading a multi-gigabyte archive.",
         "features": ["Local recovery from backup", "Storefront and service pages in EN / ES / DE / IT", "Responsive product pages and checkout", "Compact installation plugin for production"]
       },
-      "emoji-converter": {
-        "type": "Telegram / Video",
-        "title": "Emoji Converter Bot",
-        "subtitle": "Telegram stickers and custom emoji as grayscale MP4 videos",
-        "description": "Send a sticker or custom emoji in the chat and get an MP4 back.",
-        "long": "The bot extracts custom emoji from a message or accepts a sticker, downloads the original file, and returns a grayscale video. If a message has several emoji, the bot creates a separate MP4 for each one.",
-        "features": ["TGS, WEBM, and WEBP sticker support", "Multiple emoji per message", "TGS animation rendering with rlottie", "Grayscale MP4 with H.264 encoding"],
-        "externalLabel": "Open in Telegram"
-      },
       "smart-money": {
         "type": "Telegram / Trading",
         "subtitle": "Auto-scanning Bybit and staged SMC signals",
@@ -333,15 +324,6 @@
         "description": "Restaurare din backup si refacerea vitrinei, paginilor de produs si paginilor de servicii in patru limbi.",
         "long": "Magazinul WooCommerce activ a fost restaurat local dintr-un backup complet. Homepage-ul, navigatia, paginile de produs, checkout-ul si sectiunile juridice au fost actualizate in engleza, spaniola, germana si italiana. Pentru transfer sigur a fost pregatit un plugin compact de instalare, fara reincarcarea unei arhive de mai multi GB.",
         "features": ["Restaurare locala din backup", "Vitrina si pagini de servicii in EN / ES / DE / IT", "Pagini de produs si checkout responsive", "Plugin compact de instalare pentru productie"]
-      },
-      "emoji-converter": {
-        "type": "Telegram / Video",
-        "title": "Bot de conversie emoji",
-        "subtitle": "Stickere și emoji personalizate din Telegram în format MP4 alb-negru",
-        "description": "Trimite un sticker sau un emoji personalizat în chat și primești un fișier MP4.",
-        "long": "Botul extrage emojiurile personalizate din mesaje sau acceptă stickere, descarcă fișierul original și returnează un videoclip alb-negru. Dacă mesajul conține mai multe emojiuri, botul creează câte un MP4 pentru fiecare.",
-        "features": ["Suport pentru stickere TGS, WEBM și WEBP", "Mai multe emojiuri într-un singur mesaj", "Randarea animațiilor TGS cu rlottie", "MP4 alb-negru cu codare H.264"],
-        "externalLabel": "Deschide în Telegram"
       },
       "smart-money": {
         "type": "Telegram / Trading",
