@@ -7,6 +7,21 @@ export const filters = [
 
 export const projects = [
   {
+    id: 'master-sosed',
+    category: 'web',
+    type: 'Веб-сайт',
+    title: 'Мастер на час',
+    subtitle: 'Сайт услуг мастера на дом в Санкт-Петербурге',
+    description: 'Каталог работ по дому, ориентировочные цены и форма заявки на вызов мастера.',
+    long: 'На сайте можно посмотреть услуги по сборке мебели, электрике, сантехнике и мелкому ремонту, уточнить порядок выезда и оставить заявку. Заказчику доступны ориентировочные цены, ответы на частые вопросы и прямые контакты.',
+    stack: ['Vue 3', 'JavaScript', 'Responsive UI'],
+    features: ['Каталог услуг по ремонту и монтажу', 'Ориентировочные цены на работы', 'Форма заявки с проверкой телефона', 'Частые вопросы и прямые контакты'],
+    visual: 'master-sosed',
+    media: new URL('../../gif/master-sosed.mp4', import.meta.url).href,
+    link: 'https://mastersosed.ru/',
+    accent: 'orange',
+  },
+  {
     id: 'sosed-gotovit',
     category: 'web',
     type: 'WordPress / E-commerce',

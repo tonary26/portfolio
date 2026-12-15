@@ -140,6 +140,14 @@
   },
   "projectTranslations": {
     "en": {
+      "master-sosed": {
+        "type": "Website",
+        "title": "Handyman Services",
+        "subtitle": "Website for home handyman services in Saint Petersburg",
+        "description": "A home repair service catalog, estimated prices, and a form for requesting a visit.",
+        "long": "The website lists furniture assembly, electrical work, plumbing, and minor repairs. Customers can see how to arrange a visit, check estimated prices, browse FAQs, and send a request or contact the handyman directly.",
+        "features": ["Repair and installation service catalog", "Estimated prices", "Request form with phone number validation", "FAQs and direct contacts"]
+      },
       "sosed-gotovit": {
         "type": "WordPress / E-commerce",
         "title": "Sosed Gotovit",
@@ -250,6 +258,14 @@
       }
     },
     "ro": {
+      "master-sosed": {
+        "type": "Site web",
+        "title": "Meșter la domiciliu",
+        "subtitle": "Site pentru servicii de reparații la domiciliu în Sankt Petersburg",
+        "description": "Catalog de servicii pentru locuință, prețuri orientative și formular pentru solicitarea unei vizite.",
+        "long": "Site-ul prezintă servicii de montaj mobilier, lucrări electrice, instalații sanitare și reparații minore. Clienții pot afla cum se programează o vizită, consulta prețurile orientative și întrebările frecvente sau trimite o cerere.",
+        "features": ["Catalog de servicii de reparații și montaj", "Prețuri orientative", "Formular de solicitare cu validarea numărului de telefon", "Întrebări frecvente și date de contact"]
+      },
       "sosed-gotovit": {
         "type": "WordPress / E-commerce",
         "title": "Sosed Gotovit",
